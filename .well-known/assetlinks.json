@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shubham.moviezon",
+      "sha256_cert_fingerprints": [
+        "09:34:D8:0E:D9:E5:CD:00:DB:13:2A:5F:78:F5:42:77:DF:E9:8E:CA:75:A5:82:AF:C8:AB:E7:FD:30:2E:8A:20"
+      ]
+    }
+  }
+]
