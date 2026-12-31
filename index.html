@@ -5,15 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
-<title>Open in MovieZon</title>
+<title>MovieZon — Open Shared Title</title>
+<meta name="description" content="Open this shared movie or series directly in MovieZon.">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" type="image/png" sizes="32x32" href="https://moviezon-links.github.io/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://moviezon-links.github.io/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MovieZon">
+<meta property="og:title" content="Watch on MovieZon">
+<meta property="og:description" content="Tap to open this shared movie or series directly in MovieZon.">
+<meta property="og:url" content="https://moviezon-links.github.io/">
+<meta property="og:image" content="https://moviezon-links.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Watch on MovieZon">
+<meta name="twitter:description" content="Tap to open this shared movie or series directly in MovieZon.">
+<meta name="twitter:image" content="https://moviezon-links.github.io/og-image.png">
 <style>
   :root { color-scheme: dark; --bg: #07070c; --card: #12121b; --border: rgba(255,255,255,.12); --text: #f5f5fa; --muted: #a6a7bd; --ok: #2ecc71; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; min-height: 100%; background: radial-gradient(circle at 50% 0%, #1c1224 0%, var(--bg) 62%); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; }
   .wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
   .card { width: 100%; max-width: 440px; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px 20px; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
-  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-  .logo { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, #e50914, #ff5f6d); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; color: #fff; flex-shrink: 0; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .logo-img { width: 42px; height: 42px; border-radius: 10px; display: block; object-fit: cover; flex-shrink: 0; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
   .brand-name { font-size: 20px; font-weight: 700; letter-spacing: -.3px; }
   .pill { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(229,9,20,.16); border: 1px solid rgba(229,9,20,.45); color: #ff99a0; margin-bottom: 12px; }
   .pill.pv { background: rgba(0,168,225,.15); border-color: rgba(0,168,225,.45); color: #8cdfff; }
@@ -37,7 +54,7 @@
 <main class="wrap">
   <section class="card" aria-live="polite">
     <div class="brand">
-      <span class="logo" aria-hidden="true">MZ</span>
+      <img class="logo-img" src="./logo.png" width="42" height="42" alt="MovieZon">
       <span class="brand-name">MovieZon</span>
     </div>
     <div id="state-valid" class="hidden">
